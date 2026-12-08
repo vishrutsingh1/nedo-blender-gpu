@@ -1,0 +1,25 @@
+schema_version = "1.0.0"
+
+id = "nedo_cloth"
+version = "0.2.1"
+name = "NeDO Cloth (GPU)"
+tagline = "NVIDIA NeDO neural cloth solver on CUDA via NVIDIA Warp"
+maintainer = "vishrut"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = [
+  "2026 NeDO authors (Jingyu Zhou, Chenyang Zhou, Junjie Cao, Miles Macklin, Anka He Chen), Apache-2.0 kernels and weights",
+]
+
+
+tags = ["Physics", "Animation"]
+
+[permissions]
+files = "Writes simulation point caches (.pc2) next to the .blend file"
+network = "Optionally downloads NVIDIA Warp from PyPI when you press Install GPU Backend"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc"]
