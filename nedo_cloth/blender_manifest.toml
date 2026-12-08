@@ -2,9 +2,10 @@ schema_version = "1.0.0"
 
 id = "nedo_cloth"
 version = "0.2.1"
-name = "NeDO Cloth (GPU)"
+name = "NeDO Blender GPU"
 tagline = "NVIDIA NeDO neural cloth solver on CUDA via NVIDIA Warp"
-maintainer = "vishrut"
+maintainer = "vishrutsingh1"
+website = "https://github.com/vishrutsingh1/nedo-blender-gpu"
 type = "add-on"
 
 blender_version_min = "4.2.0"
